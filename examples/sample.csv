@@ -1,0 +1,7 @@
+period,branch,metric,plan,actual,forecast
+2027-W01,North,Revenue,100000,92000,101000
+2027-W01,South,Revenue,70000,54000,65000
+2027-W01,East,Revenue,30000,27000,29000
+2027-W01,North,Orders,120,108,125
+2027-W01,South,Orders,100,90,88
+2027-W01,East,Orders,80,72,
